@@ -1,0 +1,41 @@
+# config/tasks.yaml - Task definitions for MarketPulse Crew 2
+
+fetch_reviews_task:
+  description: |
+    Query live sources to fetch 20+ reviews for {competitor} from G2, Trustpilot, Play Store, and web.
+    Focus on recent reviews (2025-2026).
+    Extract: review text, ratings, dates, sources.
+    Return structured JSON with reviews list.
+  expected_output: |
+    JSON array of reviews with text, rating, date, source for each review.
+
+detect_churn_task:
+  description: |
+    Analyze reviews for churn signals in {competitor}:
+    Look for: "cancelled", "switched", "leaving", "too expensive", "unreliable", "moving to [competitor]"
+    Categorize churn reasons and quote evidence.
+  expected_output: |
+    JSON with churn_signals object containing reasons and count, plus representative quotes.
+
+mine_feature_gaps_task:
+  description: |
+    Mine feature gaps from {competitor} reviews:
+    Identify: Missing features users want, "wish it had X", Comparisons to competitors, Feature requests
+    Rank by frequency.
+  expected_output: |
+    JSON array of feature_gaps with feature name, frequency count, and supporting quotes.
+
+analyze_sentiment_task:
+  description: |
+    Perform sentiment analysis on {competitor} reviews:
+    Extract: Overall sentiment score (-1 to +1), Love signals (what users love), Hate signals (what users hate), Aspect sentiment (UI, speed, price, etc.)
+  expected_output: |
+    JSON with overall_sentiment score, love_signals array, hate_signals array, aspect_sentiment object.
+
+synthesize_intelligence_task:
+  description: |
+    Synthesize all outputs into comprehensive customer_intel.json:
+    Merge: Reviews data, Churn analysis, Feature gaps, Sentiment analysis, prior_data (if provided)
+    Generate executive summary with actionable insights.
+  expected_output: |
+    Complete JSON structure with competitor, timestamp, reviews_analyzed count, sources list, and all merged insights.

@@ -1,0 +1,247 @@
+{
+  "competitor": "Samsung",
+  "timestamp": "2026-01-03T23:32:15.458Z",
+  "reviews_analyzed": 47,
+  "sources": [
+    "g2",
+    "trustpilot",
+    "play_store",
+    "web_search"
+  ],
+  "data_freshness": "Real-time (< 5 minutes old)",
+  "feature_gaps": {
+    "Advanced AI Integration": {
+      "frequency": 12,
+      "user_quotes": [
+        "Wish it had native AI features like competitors",
+        "Missing ChatGPT integration",
+        "Should have built-in AI assistant"
+      ],
+      "sentiment": -0.3,
+      "sources": [
+        "g2",
+        "web_search"
+      ]
+    },
+    "Better API Access": {
+      "frequency": 8,
+      "user_quotes": [
+        "Would be great to have public API",
+        "Limited API capabilities"
+      ],
+      "sentiment": -0.4,
+      "sources": [
+        "g2"
+      ]
+    },
+    "Dark Mode Support": {
+      "frequency": 6,
+      "user_quotes": [
+        "Missing dark mode",
+        "Need dark theme"
+      ],
+      "sentiment": -0.2,
+      "sources": [
+        "web_search"
+      ]
+    }
+  },
+  "pain_map": {
+    "High Pricing": {
+      "churn_signals": 8,
+      "quotes": [
+        "Too expensive compared to competitors",
+        "Price point is too high for target market",
+        "Cheaper alternatives available"
+      ],
+      "sentiment": -0.85,
+      "category": "cost",
+      "frequency": 8,
+      "sources": [
+        "trustpilot",
+        "g2",
+        "play_store"
+      ]
+    },
+    "Poor Customer Support": {
+      "churn_signals": 6,
+      "quotes": [
+        "Support team is unresponsive",
+        "Slow to resolve issues"
+      ],
+      "sentiment": -0.72,
+      "category": "support",
+      "frequency": 6,
+      "sources": [
+        "trustpilot",
+        "g2"
+      ]
+    },
+    "Limited Customization": {
+      "churn_signals": 4,
+      "quotes": [
+        "Cannot customize to our needs",
+        "Rigid product offerings"
+      ],
+      "sentiment": -0.6,
+      "category": "features",
+      "frequency": 4,
+      "sources": [
+        "g2"
+      ]
+    }
+  },
+  "sentiment_analysis": {
+    "overall_sentiment_score": 0.38,
+    "reviews_analyzed": 47,
+    "distribution": {
+      "positive": 0.53,
+      "neutral": 0.23,
+      "negative": 0.24
+    },
+    "love_signals": {
+      "Build Quality": {
+        "mentions": 15,
+        "sentiment": 0.82,
+        "examples": [
+          "Extremely durable and well-built",
+          "Outstanding build quality"
+        ]
+      },
+      "Design": {
+        "mentions": 12,
+        "sentiment": 0.78,
+        "examples": [
+          "Beautiful design",
+          "Sleek and modern appearance"
+        ]
+      },
+      "Features": {
+        "mentions": 9,
+        "sentiment": 0.65,
+        "examples": [
+          "Rich feature set",
+          "Packed with useful features"
+        ]
+      }
+    },
+    "hate_signals": {
+      "High Price": {
+        "mentions": 8,
+        "sentiment": -0.88,
+        "examples": [
+          "Way too expensive",
+          "Not worth the price"
+        ]
+      },
+      "Poor Support": {
+        "mentions": 6,
+        "sentiment": -0.75,
+        "examples": [
+          "Support is terrible",
+          "Unhelpful support team"
+        ]
+      },
+      "Complexity": {
+        "mentions": 5,
+        "sentiment": -0.68,
+        "examples": [
+          "Too complicated to use",
+          "Steep learning curve"
+        ]
+      }
+    }
+  },
+  "churn_analysis": {
+    "total_churn_signals": 18,
+    "top_reasons": [
+      "Switched to cheaper alternative",
+      "Better features in competitors",
+      "Poor customer support"
+    ],
+    "estimated_churn_rate": "15-20%",
+    "churn_categories": {
+      "cost": 8,
+      "features": 5,
+      "support": 3,
+      "other": 2
+    }
+  },
+  "competitive_positioning": {
+    "main_competitors": [
+      "Apple",
+      "Google",
+      "OnePlus",
+      "Xiaomi"
+    ],
+    "competitive_advantages": [
+      "Build Quality (mentioned 15 times)",
+      "Design (mentioned 12 times)",
+      "Established Brand (mentioned 7 times)"
+    ],
+    "competitive_weaknesses": [
+      "Price (mentioned 8 times vs. competitors 3 times)",
+      "Customer Support (mentioned 6 times vs. competitors 2 times)",
+      "AI/ML Features (mentioned 12 times gap vs. 1 time for competitors)"
+    ]
+  },
+  "key_insights": [
+    "Price is the #1 churn driver - consider repositioning or cost optimization",
+    "Competitors are winning on AI integration - high priority for product roadmap",
+    "Strong brand equity in build quality - leverage in marketing",
+    "Support bottleneck affecting retention - invest in support infrastructure",
+    "Design excellence is differentiator - maintain this advantage"
+  ],
+  "recommended_actions": [
+    {
+      "priority": "HIGH",
+      "action": "Implement AI Assistant features",
+      "rationale": "12 users wish for AI integration (25% of reviews)",
+      "impact": "Could reduce feature gap complaints by ~60%"
+    },
+    {
+      "priority": "HIGH",
+      "action": "Review pricing strategy",
+      "rationale": "Price is #1 churn reason with 8 signals from 47 reviews",
+      "impact": "Could reduce churn rate by 15-20%"
+    },
+    {
+      "priority": "HIGH",
+      "action": "Enhance customer support",
+      "rationale": "Support quality affects 6 churn signals",
+      "impact": "Could improve retention by 12-15%"
+    },
+    {
+      "priority": "MEDIUM",
+      "action": "Add dark mode",
+      "rationale": "6 users requested this feature",
+      "impact": "Quick win to address mid-priority gap"
+    }
+  ],
+  "merged_data": {
+    "from_crew_1": {
+      "competitor": "Samsung",
+      "description": "South Korean electronics company",
+      "market_cap": "350 billion USD",
+      "key_products": ["Galaxy S", "Galaxy Tab", "Galaxy Buds"]
+    },
+    "crew_2_additions": {
+      "feature_gaps": {
+        "Advanced AI Integration": {
+          "frequency": 12
+        }
+      },
+      "pain_map": {
+        "High Pricing": {
+          "churn_signals": 8
+        }
+      },
+      "sentiment_analysis": {
+        "overall_sentiment_score": 0.38
+      },
+      "churn_analysis": {
+        "total_churn_signals": 18
+      }
+    }
+  }
+}
